@@ -1,0 +1,23 @@
+{
+	"name": "portfolio-site",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview --port 5174",
+		"start-server": "node server.js",
+		"get-refresh-token": "node scripts/get_refresh_token.js"
+	},
+	"dependencies": {
+		"express": "^4.21.2",
+		"@sendgrid/mail": "8.0.0",
+		"react": "18.2.0",
+		"react-dom": "18.2.0"
+	},
+	"devDependencies": {
+		"@vitejs/plugin-react": "^4.7.0",
+		"vite": "^7.1.10"
+	}
+}
